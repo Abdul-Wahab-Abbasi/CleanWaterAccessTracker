@@ -1,0 +1,348 @@
+source_id,area,district,province,source_type,water_quality_status,contaminant,functional_status,last_inspection_date,population_served,complaint_count,latitude,longitude
+PK-0121,Chachro,Tharparkar,Sindh,Dug Well,Unsafe,Salinity (TDS),working,2025-09-20,927,23,25.11982,70.23893
+PK-0323,Sariab,Quetta,Balochistan,HP,Unfit,Nitrate,Out of Order,2026-02-28,960,42,30.11731,66.98265
+PK-0284,Pabbi,Nowshera,Khyber Pakhtunkhwa,Hand Pump,Potable,None,Functional,2025-09-29,1199,5,34.02785,71.77352
+PK-0175,Tando Muhammad Khan,Tando M. Khan,Sindh,Tube Well,Unfit,Arsenic,OK,2026-03-21,1133,22,25.08521,68.56538
+PK-0069,Gadap Town,Karachi Central,Sindh,tube well,Safe,None,Functional,13/09/2025,2313,0,25.06509,67.17378
+PK-0237,Alipur,Muzaffargarh,Punjab,RO Plant,Inspection Due,,Working,18-Sep-2025,3126,13,29.40547,70.90907
+PK-0163,Dokri,Larkana,Sindh,Open Well,SAFE,None,Operational,2025-06-23,1390,2,27.38685,68.07217
+PK-0239,Alipur,Muzaffargarh,Punjab,RO Plant,safe,None,Broken,19/07/2024,2586,6,29.33332,70.90185
+PK-0295,Pabbi,Nowshera,Khyber Pakhtunkhwa,Water Tanker Point,needs inspection,,Operational,15/04/2026,"1,623",10,34.0156,71.79811
+PK-0142,Ratodero,Larkana,Sindh,Piped Water,Pending Test,,Non-Functional,2025-12-28,5255,47,27.76892,68.30696
+PK-0310,Hazara Town,Quetta,Balochistan,Hand Pump,UNSAFE,Salinity (TDS),working,03/03/2026,294,,30.12352,66.96257
+PK-0057,Korangi,Karachi East,Sindh,RO Plant,Safe,None,Functional,,9245,15,24.81313,67.13783
+PK-0006,Orangi Town,Karachi West,Sindh,HP,UNSAFE,E. coli,OK,2026-05-07,2634,28,24.94311,67.00977
+PK-0111,Chachro,Tharparkar,Sindh,HP,pending,,Not Working,2025-04-13,622,16,25.10809,70.23174
+PK-0288,Pabbi,Nowshera,Khyber Pakhtunkhwa,Tanker Stand,safe,None,Broken,15/02/2026,2147,13,34.02023,71.81468
+PK-0108,Islamkot,Tharparkar,Sindh,Tanker Point,unsafe,Turbidity,Out of Order,25/03/2026,1868,51,24.66982,70.17686
+PK-0178,Tando Muhammad Khan,Tando M. Khan,Sindh,tube well,UNSAFE,Arsenic,Working,28/02/2026,1398,25,25.134,68.56432
+PK-0283,Pabbi,Nowshera,Khyber Pakhtunkhwa,hand pump,un-safe,Turbidity,Low Flow,2026-05-28,983,25,33.96579,71.81614
+PK-0029,Lyari,Karachi South,Sindh,Dug Well,?,,Out of Order,04-Aug-2024,3022,20,24.89617,67.00319
+PK-0061,Korangi,Karachi East,Sindh,Borehole,Unfit,Nitrate,Working,2026-04-27,4122,40,24.82386,67.12478
+PK-0148,Ratodero,Larkana,Sindh,HP,pending,,working,20-Jan-2025,519,8,27.81818,68.28775
+PK-0085,Mithi,Tharparkar,Sindh,Motorized Borehole,-,,working,2024-04-06,1180,15,24.73997,69.8259
+PK-0116,Chachro,Tharparkar,Sindh,bore hole, Safe ,None,Out of Order,2023-12-04,1005,4,25.15427,70.22871
+PK-0243,Rajanpur City,Rajanpur,Punjab,HP,needs inspection,,Non-Functional,21/05/2025,837,15,29.09769,70.32169
+PK-0244,Rajanpur City,Rajanpur,Punjab,Dug Well,Unsafe,Turbidity,Out of Order,2026-02-17,504,39,29.11395,70.33816
+PK-0072,Gadap Town,Karachi Central,Sindh,Handpump,UNSAFE,Salinity (TDS),broken,17/02/2025,855,38,25.05958,67.15591
+PK-0098,Islamkot,Tharparkar,Sindh,RO Plant,Not Safe,Fluoride,Intermittent,,2279,44,24.69497,70.16634
+PK-0021,Lyari,Karachi South,Sindh,HP,Needs Inspection,,Operational,05/06/2025,1496,6,24.86699,66.99911
+PK-0166,Dokri,Larkana,Sindh,piped supply,Potable,None,Functional,2025-02-10,3879,10,27.3502,68.09341
+PK-0191,  KOT LAKHPAT ,Lahore,Punjab,Open Well,un-safe,Arsenic,Working,28/12/2025,1717,26,31.46272,74.31911
+PK-0320,Sariab,Quetta,Balochistan,Hand Pump, Safe ,None,broken,23/02/2026,1928,8,30.14365,66.97691
+PK-0316,Sariab,Quetta,Balochistan,Piped Supply,Inspection Due,,Operational,10/06/2026,5613,19,30.15786,67.02554
+PK-0290,Pabbi,Nowshera,Khyber Pakhtunkhwa,bore hole,Unsafe,Turbidity,Partial,2025-10-28,1556,30,34.00287,71.80969
+PK-0302,Hazara Town,Quetta,Balochistan,Handpump,Not Safe,Salinity (TDS),broken,24-Apr-2026,843,48,30.14804,66.96262
+PK-0165,Dokri,Larkana,Sindh,piped supply,SAFE,None,Non-Functional,2025-11-23,4510,13,27.36196,68.09486
+PK-0252,Rajanpur City,Rajanpur,Punjab,Motorized Borehole,pending,,Broken,2026-01-10,1172,16,29.08376,70.33987
+PK-0246,Rajanpur City,Rajanpur,Punjab,Water Tanker Point,UNSAFE,Turbidity,Not Working,19/02/2026,2196,60,29.12266,70.34811
+PK-0297,Hazara Town,Quetta,Balochistan,HP,SAFE,None,Needs Repair,20/05/2026,1701,2,30.15182,66.96757
+PK-0050,Korangi,Karachi East,Sindh,Tubewell,Contaminated,Nitrate,Partial,2026-05-31,2280,39,24.80533,67.12336
+PK-0321,Sariab,Quetta,Balochistan,bore hole,needs inspection,,Operational,22/10/2025,"2,083",6,30.11966,66.97928
+PK-0138,Diplo,Tharparkar,Sindh,piped supply,safe,None,Partial,11-Apr-2026,2393,2,24.4588,69.57191
+PK-0015,Lyari,Karachi South,Sindh,HP,Inspection Due,,Broken,19/10/2024,3213,,24.88896,66.99485
+PK-0226,Kasur City,Kasur,Punjab,Filtration Plant,Inspection Due,,Needs Repair,2026-03-31,,35,31.13716,74.44554
+PK-0184,Kot Lakhpat,Lahore,Punjab,filtration plant,SAFE,None,working,2026-03-12,6336,5,31.44933,74.33379
+PK-0327,Dera Bugti,Dera Bugti,Balochistan,RO Plant,Needs Inspection,,working,,"1,470",13,29.02109,69.1828
+PK-0258,Badhber,Peshawar,Khyber Pakhtunkhwa,hand pump,Pass,None,Working,,565,1,33.93522,71.50182
+PK-0202,Shahdara,Lahore,Punjab,tube well,pending,,Functional,2026-07-15,1376,8,31.60697,74.26443
+PK-0262,Badhber,Peshawar,Khyber Pakhtunkhwa,Tanker Stand,needs inspection,,Functional,03/08/2025,3100,-1,33.94415,71.52754
+PK-0045,Korangi,Karachi East,Sindh,Handpump,safe,None,Operational,2026-01-30,2505,3,24.83651,67.13793
+PK-0296,Pabbi,Nowshera,Khyber Pakhtunkhwa,Piped Supply,OK,None,OK,2025-10-13,4045,4,34.01513,71.78359
+PK-0249,Rajanpur City,Rajanpur,Punjab,Tubewell,Potable,None,Needs Repair,2026-06-26,992,2,29.10756,70.33709
+PK-0174,Tando Muhammad Khan,Tando M. Khan,Sindh,Hand Pump,Safe,None,OK,21-Feb-2026,1395,2,25.13188,68.53777
+PK-0193,Kot Lakhpat,Lahore,Punjab,filtration plant,Needs Inspection,,Working,2026-05-13,7276,24,31.47698,74.29486
+PK-0059,Korangi,Karachi East,Sindh,Tanker Point,Unsafe,Arsenic,broken,23/09/2025,4097,84,24.82069,67.12279
+PK-0149,Ratodero,Larkana,Sindh,Piped Supply,unsafe,E. coli,Partial,23-Apr-2026,"4,982",77,27.80839,68.28519
+PK-0058,  KORANGI ,Karachi East,Sindh,filtration plant, Safe ,None,Not Working,2025-11-06,8119,,24.84373,67.11871
+PK-0115,Chachro,Tharparkar,Sindh,HP,Unfit,Salinity (TDS),OK,22/11/2025,522,17,25.11216,70.18136
+PK-0281,Mattani,Peshawar,Khyber Pakhtunkhwa,tube well,OK,None,Operational,01-May-2026,,4,33.8484,71.56204
+PK-0127,Diplo,Tharparkar,Sindh,HP,Pending Test,,OK,27-May-2026,777,11,24.46056,69.59528
+PK-0074,Malir,Karachi East,Sindh,bore hole,UNSAFE,Nitrate,Working,21-Jun-2026,2681,34,24.88098,67.21337
+PK-0100,Islamkot,Tharparkar,Sindh,hand pump,Not Safe,Salinity (TDS),working,01-Mar-2024,185,12,24.70109,70.15744
+PK-0186,Kot Lakhpat,Lahore,Punjab,Motorized Borehole,Potable,None,OK,01/05/2026,5227,4,31.4538,74.33086
+PK-0272,Mattani,Peshawar,Khyber Pakhtunkhwa,Tubewell, Safe ,None,Operational,2025-08-01,2179,2,33.88204,71.55206
+PK-0251,Rajanpur City,Rajanpur,Punjab,bore hole,needs inspection,,Intermittent,30/03/2026,1402,15,29.10071,70.30586
+PK-0082,Malir,Karachi East,Sindh,Piped Water,Needs Inspection,,working,2025-12-30,8422,31,24.91932,67.18533
+PK-0289,  PABBI ,Nowshera,Khyber Pakhtunkhwa,HP,Potable,None,Functional,2026-03-13,1167,2,34.02251,71.78893
+PK-0153,Ratodero,Larkana,Sindh,tube well,Inspection Due,,Working,26-Oct-2024,2251,13,27.79395,68.30091
+PK-0096,Mithi,Tharparkar,Sindh,tube well,Unsafe,Salinity (TDS),Operational,23/01/2026,975,20,24.7454,69.8279
+PK-0112,Chachro,Tharparkar,Sindh,piped supply,un-safe,Salinity (TDS),Operational,07-Dec-2025,2154,36,25.10054,70.21891
+PK-0084,Malir,Karachi East,Sindh,hand pump,Inspection Due,,Partially Working,05/06/2025,1560,10,24.86958,67.19715
+PK-0314,Sariab,Quetta,Balochistan,Tubewell, Safe ,None,working,25-Dec-2025,"1,364",5,30.13918,67.01281
+PK-0300,Hazara Town,Quetta,Balochistan,Piped Water,UNSAFE,Salinity (TDS),OK,30-Oct-2025,5481,50,30.13356,66.93791
+PK-0147,Ratodero,Larkana,Sindh,Tanker Stand,Inspection Due,,Low Flow,2025-06-05,3590,29,27.83304,68.26511
+PK-0123,Chachro,Tharparkar,Sindh,Piped Supply,OK,None,Working,2024-11-28,2246,-1,25.1322,70.23868
+PK-0010,Orangi Town,Karachi West,Sindh,Piped Supply,SAFE,None,Working,23/11/2025,11253,15,24.95833,66.98485
+PK-0171,Tando Muhammad Khan,Tando M. Khan,Sindh,Dug Well,Unsafe,Arsenic,Working,27/04/2024,1226,-1,25.09843,68.5394
+PK-0328,  DERA BUGTI ,Dera Bugti,Balochistan,hand pump,unsafe,Salinity (TDS),Needs Repair,2026-01-08,"1,037",20,29.05739,69.14991
+PK-0311,Hazara Town,Quetta,Balochistan,HP,Contaminated,Salinity (TDS),Out of Order,2024-12-27,2066,66,30.15038,66.94699
+PK-0051,Korangi,Karachi East,Sindh,HP, Safe ,None,Broken,20/10/2024,2980,13,24.83002,67.11698
+PK-0298,Hazara Town,Quetta,Balochistan,Handpump,Unfit,E. coli,OK,11-Feb-2026,849,17,30.13236,66.95145
+PK-0311,Hazara Town,Quetta,Balochistan,HP,Contaminated,Salinity (TDS),Out of Order,29/06/2025,2066,66,30.15038,66.94699
+PK-0276,Mattani,Peshawar,Khyber Pakhtunkhwa,piped supply,Safe,None,Out of Order,25/05/2025,4684,17,33.8636,71.56892
+PK-0143,Ratodero,Larkana,Sindh,HP,safe,None,OK,13/12/2024,1472,0,27.77566,68.29859
+PK-0151,Ratodero,Larkana,Sindh,Motorized Borehole,Pass,None,Operational,25-Aug-2025,2148,2,27.79226,68.31298
+PK-0079,Malir,Karachi East,Sindh,Hand Pump,Potable,None,Operational,20/11/2025,1947,5,24.90199,67.18743
+PK-0077,Malir,Karachi East,Sindh,dug well,UNSAFE,Nitrate,Low Flow,2026-02-09,258,16,24.87239,67.21029
+PK-0334,Dera Bugti,Dera Bugti,Balochistan,bore hole,unsafe,Salinity (TDS),Partial,2024-06-22,717,32,29.04552,69.15751
+PK-0083,Malir,Karachi East,Sindh,HP,needs inspection,,Intermittent,2026-03-19,"1,569",-1,24.90151,67.18849
+PK-0256,Rajanpur City,Rajanpur,Punjab,Tubewell,Pass,None,Operational,2026-01-02,902,1,29.09053,70.32716
+PK-0090,Mithi,Tharparkar,Sindh,Open Well,Unsafe,Nitrate,Broken,18-May-2024,1352,36,24.77292,69.8241
+PK-0209,Shahdara,Lahore,Punjab,piped supply,Potable,None,Partial,09/07/2025,7767,14,31.62909,74.27176
+PK-0189,Kot Lakhpat,Lahore,Punjab,Borehole,Needs Inspection,,OK,2026-06-02,3773,12,31.44504,74.34409
+PK-0134,Diplo,Tharparkar,Sindh,piped supply,SAFE,None,working,2026-02-26,2230,5,24.46144,69.56304
+PK-0264,Badhber,Peshawar,Khyber Pakhtunkhwa,RO Plant, Safe ,None,Working,,5172,7,33.93395,71.50594
+PK-0196,Kot Lakhpat,Lahore,Punjab,HP,OK,None,Operational,2024-09-26,"3,557",10,31.46362,74.30615
+PK-0222,Kasur City,Kasur,Punjab,Tube Well,OK,None,Out of Order,30/03/2026,2194,8,31.13178,74.48728
+PK-0073,Gadap Town,Karachi Central,Sindh,HP,SAFE,None,Operational,29-Jul-2024,815,1,25.07121,67.14435
+PK-0092,Mithi,Tharparkar,Sindh,Hand Pump,Pending Test,,Broken,2026-02-27,1124,14,24.75116,69.80614
+PK-0157,Dokri,Larkana,Sindh,Borehole,needs inspection,,Operational,19/05/2025,752,5,27.37861,68.09274
+PK-0139,Diplo,Tharparkar,Sindh,Piped Supply,UNSAFE,Fluoride,Not Working,2025-02-15,"2,838",79,24.48572,69.55918
+PK-0329,Dera Bugti,Dera Bugti,Balochistan,HP,UNSAFE,Salinity (TDS),Functional,07/03/2024,60,13,29.01351,69.1475
+PK-0155,  RATODERO ,Larkana,Sindh,bore hole,Unsafe,E. coli,OK,2026-01-11,"2,379",28,27.82535,68.313
+PK-0291,Pabbi,Nowshera,Khyber Pakhtunkhwa,Piped Water,?,None,Out of Order,2025-05-11,4231,-1,33.96061,71.81006
+PK-0001,Orangi Town,Karachi West,Sindh,Hand Pump,Contaminated,Salinity (TDS),Partially Working,07/10/2024,"1,958",44,24.92661,66.99157
+PK-0099,Islamkot,Tharparkar,Sindh,Piped Water,Safe,None,Intermittent,2025-12-11,3098,,24.69787,70.17964
+PK-0016,Lyari,Karachi South,Sindh,Borehole,Potable,None,OK,11/03/2026,4903,4,24.86681,66.9841
+PK-0122,Chachro,Tharparkar,Sindh,Hand Pump,Pending Test,,Non-Functional,29-Aug-2025,263,15,25.13653,70.21668
+PK-0333,Dera Bugti,Dera Bugti,Balochistan,bore hole, Safe ,None,Partially Working,2025-04-08,1004,,29.03725,69.14601
+PK-0190,Kot Lakhpat,Lahore,Punjab,RO Plant,pending,,OK,,7619,25,31.45954,74.3202
+PK-0234,Alipur,Muzaffargarh,Punjab,Motorized Borehole,unsafe,Turbidity,Low Flow,15-Aug-2025,1414,26,29.38978,70.9256
+PK-0274,Mattani,Peshawar,Khyber Pakhtunkhwa,hand pump,unsafe,E. coli,Operational,2024-06-04,790,25,33.85358,71.55997
+PK-0044,Baldia Town,Karachi West,Sindh,bore hole,Needs Inspection,,Functional,,"2,041",15,24.93023,66.94783
+PK-0337,Dera Bugti,Dera Bugti,Balochistan,Hand Pump,UNSAFE,Salinity (TDS),Needs Repair,04/05/2026,553,23,29.0557,69.15619
+PK-0119,Chachro,Tharparkar,Sindh,Motorized Borehole,needs inspection,,Intermittent,2025-11-04,1263,10,25.11686,70.23181
+PK-0325,Dera Bugti,Dera Bugti,Balochistan,hand pump,UNSAFE,Arsenic,broken,13-Feb-2025,498,32,29.02603,69.15003
+PK-0201,Shahdara,Lahore,Punjab,bore hole,needs inspection,,Partial,02/04/2026,3959,30,31.59672,74.22999
+PK-0233,Alipur,Muzaffargarh,Punjab,Tubewell,Not Safe,Turbidity,OK,2026-04-08,1041,13,29.37629,70.91915
+PK-0037,Baldia Town,Karachi West,Sindh,Tanker Stand,Pending Test,,OK,2026-01-02,5089,23,24.93761,66.93429
+PK-0194,Kot Lakhpat,Lahore,Punjab,Dug Well,pending,,OK,03-Dec-2025,1137,6,31.50091,74.30512
+PK-0247,Rajanpur City,Rajanpur,Punjab,RO Plant,Potable,None,Low Flow,23/05/2025,,4,29.10674,70.34835
+PK-0341,Dera Bugti,Dera Bugti,Balochistan,Dug Well,UNSAFE,Salinity (TDS),Broken,04/08/2025,752,32,29.00713,69.1707
+PK-0231,Alipur,Muzaffargarh,Punjab,Handpump,un-safe,Turbidity,working,28-Mar-2025,1086,18,29.36485,70.91412
+PK-0064,Gadap Town,Karachi Central,Sindh,HP,To Be Tested,,Working,2025-07-12,335,3,25.07204,67.15471
+PK-0292,Pabbi,Nowshera,Khyber Pakhtunkhwa,Borehole,To Be Tested,,working,22/05/2026,1570,11,33.99989,71.79167
+PK-0026,Lyari,Karachi South,Sindh,Hand Pump,safe,None,Intermittent,05/02/2025,3202,11,24.90943,67.00154
+PK-0278,Mattani,Peshawar,Khyber Pakhtunkhwa,hand pump,Safe,None,broken,18/06/2025,963,4,33.83103,71.55028
+PK-0270,Mattani,Peshawar,Khyber Pakhtunkhwa,Handpump,unsafe,Salinity (TDS),Needs Repair,2025-09-18,"1,096",24,33.83717,71.56513
+PK-0279,Mattani,Peshawar,Khyber Pakhtunkhwa,hand pump,safe,None,Intermittent,15-Sep-2023,1587,0,33.83756,71.57718
+PK-0150,Ratodero,Larkana,Sindh,Hand Pump,OK,None,broken,19-Mar-2025,2728,12,27.81713,68.30428
+PK-0053,Korangi,Karachi East,Sindh,piped supply,pending,,Partial,2026-03-05,9272,39,24.84049,67.10503
+PK-0002,Orangi Town,Karachi West,Sindh,Borehole,SAFE,None,broken,2025-03-25,5319,10,24.96339,66.99396
+PK-0200,Shahdara,Lahore,Punjab,tube well,SAFE,None,Partially Working,26/04/2026,2891,3,31.6242,74.29143
+PK-0086,Mithi,Tharparkar,Sindh,bore hole,safe,None,Not Working,,1500,12,24.72958,69.7991
+PK-0012,Lyari,Karachi South,Sindh,HP,unsafe,E. coli,Working,18/02/2026,3572,28,24.88519,66.99469
+PK-0211,Shahdara,Lahore,Punjab,hand pump,To Be Tested,,Functional,2026-03-24,"2,032",8,31.63105,74.27284
+PK-0035,Baldia Town,Karachi West,Sindh,RO Plant,pending,,Out of Order,27/04/2026,"5,096",42,24.95237,66.9843
+PK-0185,Kot Lakhpat,Lahore,Punjab,RO Plant,safe,None,Functional,30-Apr-2026,6875,8,31.45555,74.32596
+PK-0076,Malir,Karachi East,Sindh,Handpump,needs inspection,,OK,07/05/2026,2854,11,24.89601,67.22551
+PK-0312,Sariab,Quetta,Balochistan,Tubewell,Unsafe,Nitrate,Low Flow,20/02/2026,2290,36,30.15637,67.01402
+PK-0159,Dokri,Larkana,Sindh,HP,Safe,None,Functional,18/04/2026,892,4,27.38039,68.08802
+PK-0330,Dera Bugti,Dera Bugti,Balochistan,Handpump,Needs Inspection,,Non-Functional,2026-02-20,740,,29.00528,69.16267
+PK-0146,Ratodero,Larkana,Sindh,piped supply,Contaminated,Salinity (TDS),Broken,2026-04-22,"5,985",122,27.78742,68.27698
+PK-0038,Baldia Town,Karachi West,Sindh,bore hole,Safe,None,broken,13/04/2026,4759,7,24.91724,66.9188
+PK-0217,Kasur City,Kasur,Punjab,Open Well,UNSAFE,Chromium,Working,12-Jun-2025,1793,22,31.11395,74.43231
+PK-0046,Korangi,Karachi East,Sindh,Water Tanker Point,SAFE,None,Out of Order,22/04/2026,6375,16,24.80976,67.10093
+PK-0267,Badhber,Peshawar,Khyber Pakhtunkhwa,Tanker Point,Safe,None,Needs Repair,02/04/2026,3413,5,33.93382,71.49986
+PK-0161,Dokri,Larkana,Sindh,Tanker Stand,un-safe,Arsenic,Intermittent,01/01/2026,2112,39,27.376,68.04811
+PK-0301,Hazara Town,Quetta,Balochistan,Water Tanker Point, Safe ,None,Functional,2026-04-12,2978,6,30.14118,66.9472
+PK-0212,Shahdara,Lahore,Punjab,Dug Well,Unfit,Arsenic,Partially Working,06/04/2026,1410,33,31.63019,74.30381
+PK-0207,Shahdara,Lahore,Punjab,Borehole,Unfit,Arsenic,Broken,19-Mar-2025,2457,67,31.59759,74.31708
+PK-0183,Tando Muhammad Khan,Tando M. Khan,Sindh,bore hole,Potable,None,Partially Working,07/02/2026,"2,426",5,25.12992,68.51734
+PK-0097,Mithi,Tharparkar,Sindh,HP,Potable,None,Non-Functional,01/04/2026,1223,5,24.75858,69.79657
+PK-0018,Lyari,Karachi South,Sindh,Filtration Plant,Not Safe,Arsenic,Not Working,,,134,24.87164,66.97738
+PK-0031,Baldia Town,Karachi West,Sindh,HP,un-safe,E. coli,Partial,29-May-2026,4550,55,24.90901,66.9403
+PK-0168,Dokri,Larkana,Sindh,Open Well,UNSAFE,Arsenic,OK,24-Jun-2026,362,24,27.3551,68.07641
+PK-0241,Rajanpur City,Rajanpur,Punjab,hand pump,SAFE,None,Functional,2025-02-02,424,3,29.11021,70.3351
+PK-0221,Kasur City,Kasur,Punjab,Tube Well,needs inspection,,working,2025-11-12,2881,19,31.10801,74.45717
+PK-0005,Orangi Town,Karachi West,Sindh,Borehole,Pending Test,,OK,15/12/2023,5607,25,24.95611,67.00849
+PK-0067,Gadap Town,Karachi Central,Sindh,hand pump,Needs Inspection,,Partially Working,2026-06-05,1396,8,25.0632,67.12617
+PK-0081,Malir,Karachi East,Sindh,Motorized Borehole,pending,,broken,16-May-2025,2395,24,24.86387,67.18696
+PK-0213,Shahdara,Lahore,Punjab,Tanker Stand,Contaminated,Nitrate,working,2026-04-13,5018,52,31.61887,74.311
+PK-0261,  BADHBER ,Peshawar,Khyber Pakhtunkhwa,Water Tanker Point,Potable,None,broken,17/08/2025,3018,9,33.9479,71.527
+PK-0257,Rajanpur City,Rajanpur,Punjab,Hand Pump,Pending Test,,Broken,2025-10-17,593,12,29.08859,70.34223
+PK-0206,Shahdara,Lahore,Punjab,Handpump,pending,,Working,03-Dec-2025,1543,7,31.61945,74.29045
+PK-0216,Kasur City,Kasur,Punjab,hand pump,N/A,Chromium,working,12-Jan-2026,1388,14,31.12182,74.42573
+PK-0063,Gadap Town,Karachi Central,Sindh,Open Well,unsafe,Salinity (TDS),Low Flow,08-Feb-2025,60,24,25.08555,67.15445
+PK-0136,Diplo,Tharparkar,Sindh,Motorized Borehole,unsafe,Turbidity,Not Working,26-Nov-2025,796,41,24.4734,69.60567
+PK-0313,Sariab,Quetta,Balochistan,filtration plant,OK,None,Operational,11/03/2026,4584,10,30.11957,67.01785
+PK-0277,Mattani,Peshawar,Khyber Pakhtunkhwa,Tubewell,safe,None,working,2025-07-04,73,1,33.86735,71.58169
+PK-0104,Islamkot,Tharparkar,Sindh,Handpump,SAFE,None,Working,2025-07-14,1270,4,24.70938,70.19731
+PK-0332,Dera Bugti,Dera Bugti,Balochistan,Filtration Plant,unsafe,Salinity (TDS),Partially Working,20-Apr-2024,1916,40,29.04333,69.11924
+PK-0032,Baldia Town,Karachi West,Sindh,Filtration Plant,pending,,Intermittent,14/05/2026,9051,44,24.89447,66.98462
+PK-0036,Baldia Town,Karachi West,Sindh,Hand Pump,SAFE,None,Operational,22/05/2026,1835,4,24.91555,66.97936
+PK-0110,Islamkot,Tharparkar,Sindh,Piped Supply,Unfit,Fluoride,broken,2025-07-06,3272,87,24.68615,70.16481
+PK-0338,Dera Bugti,Dera Bugti,Balochistan,bore hole,SAFE,None,Functional,27/02/2026,696,3,29.01455,69.13329
+PK-0162,Dokri,Larkana,Sindh,Tubewell,UNSAFE,Turbidity,Non-Functional,25/03/2025,"2,417",72,27.33999,68.05513
+PK-0170,Tando Muhammad Khan,Tando M. Khan,Sindh,Hand Pump,To Be Tested,,Functional,24/03/2026,1005,5,25.13215,68.57173
+PK-0255,Rajanpur City,Rajanpur,Punjab,Borehole,To Be Tested,,OK,15/04/2025,1172,10,29.13601,70.31698
+PK-0160,Dokri,Larkana,Sindh,Hand Pump,SAFE,None,Working,,1330,4,27.3466,68.11879
+PK-0287,  PABBI ,Nowshera,Khyber Pakhtunkhwa,Open Well,Pending Test,,Working,13-May-2026,86,,34.016,71.81215
+PK-0309,Hazara Town,Quetta,Balochistan,hand pump,pending,,broken,2025-11-09,815,16,30.13794,66.95768
+PK-0318,Sariab,Quetta,Balochistan,Water Tanker Point,SAFE,None,Functional,24-Jul-2025,2569,3,30.10505,66.98405
+PK-0263,Badhber,Peshawar,Khyber Pakhtunkhwa,Motorized Borehole,Potable,None,Needs Repair,2026-05-21,2766,5,33.93145,71.46544
+PK-0039,Baldia Town,Karachi West,Sindh,Piped Supply,Inspection Due,,Functional,24/07/2025,7503,44,24.93481,66.96992
+PK-0232,Alipur,Muzaffargarh,Punjab,hand pump,,Turbidity,OK,,704,15,29.38738,70.91251
+PK-0299,  HAZARA TOWN ,Quetta,Balochistan,Hand Pump,unsafe,Salinity (TDS),working,31/03/2024,1025,21,30.12108,66.92005
+PK-0167,Dokri,Larkana,Sindh,Handpump,unsafe,Arsenic,working,25-Apr-2026,790,22,27.34717,68.09833
+PK-0106,Islamkot,Tharparkar,Sindh,Borehole,pending,,OK,2026-07-02,1305,6,24.73473,70.16819
+PK-0047,Korangi,Karachi East,Sindh,Hand Pump,OK,None,Functional,,,7,24.80849,67.1635
+PK-0027,Lyari,Karachi South,Sindh,Tanker Stand,Inspection Due,,Functional,,,19,24.8851,67.01116
+PK-0093,Mithi,Tharparkar,Sindh,Hand Pump,SAFE,None,Operational,2025-12-11,1505,3,24.75799,69.78945
+PK-0020,Lyari,Karachi South,Sindh,tube well,Unfit,E. coli,Partial,2026-04-13,1399,31,24.87305,66.9934
+PK-0181,Tando Muhammad Khan,Tando M. Khan,Sindh,Motorized Borehole,pending,,OK,13/05/2026,1824,12,25.13742,68.51174
+PK-0331,Dera Bugti,Dera Bugti,Balochistan,bore hole,UNSAFE,Salinity (TDS),Operational,29/04/2026,964,19,29.01311,69.13251
+PK-0250,  RAJANPUR CITY ,Rajanpur,Punjab,Piped Water,needs inspection,,Working,24/09/2025,3452,19,29.12852,70.32264
+PK-0068,Gadap Town,Karachi Central,Sindh,bore hole, Safe ,None,Partial,10/08/2025,2691,3,25.06315,67.16523
+PK-0101,Islamkot,Tharparkar,Sindh,Tubewell,Contaminated,Fluoride,Broken,18/11/2025,1191,35,24.67508,70.14523
+PK-0056,Korangi,Karachi East,Sindh,dug well,To Be Tested,,Non-Functional,2026-03-06,"2,377",27,24.83382,67.13054
+PK-0129,Diplo,Tharparkar,Sindh,Handpump,Not Safe,Fluoride,broken,2026-06-11,807,34,24.44904,69.59855
+PK-0043,Baldia Town,Karachi West,Sindh,hand pump,un-safe,E. coli,Broken,2025-12-21,2557,65,24.90608,66.95747
+PK-0223,Kasur City,Kasur,Punjab,Filtration Plant,unsafe,Nitrate,Working,08-Jun-2025,"5,080",58,31.14582,74.44759
+PK-0208,Shahdara,Lahore,Punjab,Piped Water,needs inspection,,Not Working,14-Mar-2026,8634,,31.61942,74.26822
+PK-0176,Tando Muhammad Khan,Tando M. Khan,Sindh,piped supply,Potable,None,Not Working,18/01/2025,3047,11,25.12523,68.55939
+PK-0324,Sariab,Quetta,Balochistan,Handpump,needs inspection,,Needs Repair,27-Dec-2024,1754,14,30.12519,66.9844
+PK-0182,Tando Muhammad Khan,Tando M. Khan,Sindh,Dug Well,safe,None,Non-Functional,,1017,2,25.11321,68.53482
+PK-0094,Mithi,Tharparkar,Sindh,Tube Well,Pending Test,,Intermittent,01/03/2025,1074,17,24.74373,69.81488
+PK-0172,Tando Muhammad Khan,Tando M. Khan,Sindh,hand pump,Not Safe,Arsenic,Operational,,917,19,25.11798,68.53799
+PK-0215,Kasur City,Kasur,Punjab,Hand Pump,UNSAFE,Chromium,broken,03-Mar-2026,2038,50,31.1235,74.48482
+PK-0322,Sariab,Quetta,Balochistan,HP,Not Safe,Nitrate,Operational,25-Oct-2025,60,11,30.14726,66.99684
+PK-0238,Alipur,Muzaffargarh,Punjab,Piped Supply,Unsafe,Turbidity,Functional,2026-02-17,3496,40,29.36931,70.89915
+PK-0260,  BADHBER ,Peshawar,Khyber Pakhtunkhwa,piped supply,To Be Tested,,Out of Order,2026-02-16,4329,47,33.95042,71.4963
+PK-0242,Rajanpur City,Rajanpur,Punjab,Handpump,safe,None,OK,15-Aug-2024,949,3,29.08444,70.33224
+PK-0248,  RAJANPUR CITY ,Rajanpur,Punjab,Piped Water,SAFE,None,Low Flow,17/10/2025,,6,29.07429,70.369
+PK-0109,Islamkot,Tharparkar,Sindh,HP,UNSAFE,Salinity (TDS),Not Working,03-Mar-2026,753,,24.69757,70.17958
+PK-0177,Tando Muhammad Khan,Tando M. Khan,Sindh,Tanker Stand,SAFE,None,Operational,2026-04-07,1604,0,25.11254,68.54277
+PK-0275,Mattani,Peshawar,Khyber Pakhtunkhwa,Handpump,Potable,None,Partially Working,,1788,7,33.82418,71.54214
+PK-0266,Badhber,Peshawar,Khyber Pakhtunkhwa,RO Plant,SAFE,None,Working,2024-03-02,,11,33.92714,71.52796
+PK-0245,Rajanpur City,Rajanpur,Punjab,Borehole,Needs Inspection,,Non-Functional,2024-10-28,"1,259",21,29.07015,70.31947
+PK-0054,  KORANGI ,Karachi East,Sindh,Piped Water,Pending Test,,Working,2026-02-01,10093,43,24.84497,67.0945
+PK-0023,Lyari,Karachi South,Sindh,Handpump,Safe,None,Functional,24-Feb-2026,3940,4,24.86514,66.95186
+PK-0103,Islamkot,Tharparkar,Sindh,Handpump,pending,,Operational,07-Jun-2023,,8,24.67406,70.16435
+PK-0273,Mattani,Peshawar,Khyber Pakhtunkhwa,HP,Pass,None,OK,2024-08-27,1683,8,33.84086,71.55354
+PK-0319,Sariab,Quetta,Balochistan,piped supply,pending,,Low Flow,2025-11-13,5731,33,30.15876,67.03795
+PK-0007,Orangi Town,Karachi West,Sindh,dug well,Unfit,Salinity (TDS),Functional,27/11/2024,60,16,24.9456,66.99841
+PK-0173,Tando Muhammad Khan,Tando M. Khan,Sindh,Motorized Borehole,Not Safe,Salinity (TDS),OK,02-May-2026,1629,18,25.12723,68.53942
+PK-0199,Kot Lakhpat,Lahore,Punjab,Motorized Borehole,To Be Tested,,Needs Repair,01-Apr-2026,1489,14,31.46172,74.31678
+PK-0004,Orangi Town,Karachi West,Sindh,Tubewell,UNSAFE,E. coli,Operational,31/01/2025,"3,547",35,24.93317,66.97958
+PK-0144,Ratodero,Larkana,Sindh,Hand Pump,Needs Inspection,,Non-Functional,30/01/2026,1671,22,27.81601,68.29436
+PK-0195,Kot Lakhpat,Lahore,Punjab,Piped Water,To Be Tested,,working,2025-11-12,8774,28,31.46103,74.33824
+PK-0179,Tando Muhammad Khan,Tando M. Khan,Sindh,Piped Supply,pending,,Partial,28/08/2025,3777,25,25.14512,68.53987
+PK-0219,Kasur City,Kasur,Punjab,hand pump,SAFE,None,Low Flow,14-Jul-2026,1655,4,31.13746,74.49248
+PK-0156,Ratodero,Larkana,Sindh,Open Well,needs inspection,,Broken,2026-01-30,1386,20,27.79806,68.29536
+PK-0075,Malir,Karachi East,Sindh,Open Well,Pending Test,,broken,27-Jan-2025,485,16,24.88735,67.21839
+PK-0017,  LYARI ,Karachi South,Sindh,HP,UNSAFE,Fluoride,Partial,2025-05-25,3140,44,24.86026,66.99214
+PK-0305,Hazara Town,Quetta,Balochistan,bore hole,Pending Test,,Intermittent,2023-08-22,,26,30.12142,66.94282
+PK-0125,  CHACHRO ,Tharparkar,Sindh,Borehole,Unsafe,Salinity (TDS),Partial,13/10/2025,646,19,25.09956,70.21029
+PK-0033,Baldia Town,Karachi West,Sindh,Borehole,Potable,None,Working,09/10/2025,3493,2,24.92724,66.96735
+PK-0271,  MATTANI ,Peshawar,Khyber Pakhtunkhwa,dug well,Pass,None,Partially Working,15/11/2025,2177,3,33.8841,71.55163
+PK-0294,  PABBI ,Nowshera,Khyber Pakhtunkhwa,Open Well,Unsafe,Turbidity,working,01-Jul-2026,1517,30,34.00181,71.83295
+PK-0003,Orangi Town,Karachi West,Sindh,Handpump,unsafe,E. coli,Out of Order,2025-01-17,2962,86,24.94314,66.98631
+PK-0132,Diplo,Tharparkar,Sindh,Borehole,Inspection Due,,Non-Functional,06/03/2026,"1,211",16,24.48076,69.57742
+PK-0285,Pabbi,Nowshera,Khyber Pakhtunkhwa,Piped Water,Needs Inspection,,Working,02-Nov-2025,"3,693",22,34.00464,71.80305
+PK-0265,Badhber,Peshawar,Khyber Pakhtunkhwa,HP,Unfit,E. coli,Out of Order,27/04/2026,427,28,33.91877,71.50638
+PK-0307,Hazara Town,Quetta,Balochistan,Piped Supply,SAFE,None,Partial,10-Oct-2024,4587,5,30.14787,66.94493
+PK-0228,Alipur,Muzaffargarh,Punjab,Tanker Point,Safe,None,Low Flow,03/06/2025,,8,29.39588,70.89358
+PK-0306,Hazara Town,Quetta,Balochistan,Motorized Borehole,OK,None,Operational,2023-08-30,2591,4,30.15077,66.93377
+PK-0336,Dera Bugti,Dera Bugti,Balochistan,filtration plant,Pass,None,working,,1734,3,29.02128,69.13359
+PK-0105,Islamkot,Tharparkar,Sindh,HP,Safe,None,Not Working,06-Feb-2025,744,5,24.6852,70.19427
+PK-0169,Tando Muhammad Khan,Tando M. Khan,Sindh,Borehole,Pending Test,,Partially Working,11/06/2026,1419,13,25.08132,68.52001
+PK-0135,Diplo,Tharparkar,Sindh,dug well,To Be Tested,,Functional,26/10/2024,991,10,24.45331,69.61063
+PK-0198,  KOT LAKHPAT ,Lahore,Punjab,Handpump,Pass,None,Operational,28-Jan-2026,2552,5,31.47816,74.34374
+PK-0340,Dera Bugti,Dera Bugti,Balochistan,tube well,safe,None,Partial,26/03/2026,732,3,29.03233,69.15471
+PK-0095,Mithi,Tharparkar,Sindh,Piped Water,Unfit,Salinity (TDS),Out of Order,2026-03-12,3734,,24.71867,69.78702
+PK-0204,  SHAHDARA ,Lahore,Punjab,bore hole,OK,None,Intermittent,2025-09-16,"3,413",6,31.59521,74.29287
+PK-0088,Mithi,Tharparkar,Sindh,Hand Pump,UNSAFE,Nitrate,Needs Repair,10/07/2026,527,27,24.73964,69.78548
+PK-0107,  ISLAMKOT ,Tharparkar,Sindh,Tubewell,UNSAFE,Salinity (TDS),working,01/09/2024,1055,19,24.70723,70.19581
+PK-0140,Diplo,Tharparkar,Sindh,Borehole,safe,None,Broken,2025-05-23,782,7,24.46008,69.6149
+PK-0049,Korangi,Karachi East,Sindh,Hand Pump,Not Safe,Nitrate,Working,10-Jul-2026,572,17,24.80116,67.0837
+PK-0124,Chachro,Tharparkar,Sindh,Motorized Borehole,Unsafe,Turbidity,Operational,30/04/2026,1014,,25.11856,70.23654
+PK-0137,Diplo,Tharparkar,Sindh,Tubewell,unsafe,Fluoride,Low Flow,30-Sep-2025,1259,31,24.45986,69.58649
+PK-0286,Pabbi,Nowshera,Khyber Pakhtunkhwa,Tubewell,pending,,Operational,07/05/2025,1899,13,34.02206,71.7948
+PK-0070,Gadap Town,Karachi Central,Sindh,Borehole, Safe ,None,Needs Repair,02/06/2025,2346,7,25.04847,67.12351
+PK-0268,Badhber,Peshawar,Khyber Pakhtunkhwa,Motorized Borehole,Unfit,E. coli,working,05-May-2026,2092,39,33.90469,71.50646
+PK-0102,Islamkot,Tharparkar,Sindh,Water Tanker Point,unsafe,Fluoride,Non-Functional,2026-04-17,,61,24.73585,70.17509
+PK-0154,Ratodero,Larkana,Sindh,hand pump,un-safe,E. coli,Working,2025-10-24,1948,33,27.79852,68.28895
+PK-0131,Diplo,Tharparkar,Sindh,Tanker Stand,Needs Inspection,,Functional,,,7,24.4753,69.55345
+PK-0128,Diplo,Tharparkar,Sindh,Handpump,Potable,None,Not Working,,571,7,24.47828,69.55579
+PK-9136,   ,Tharparkar,Sindh,Tubewell,unsafe,Fluoride,Low Flow,30-Sep-2025,1259,31,24.45986,69.58649
+PK-0280,Mattani,Peshawar,Khyber Pakhtunkhwa,HP,SAFE,None,OK,04/04/2026,,2,33.88185,71.56649
+PK-0197,  KOT LAKHPAT ,Lahore,Punjab,Hand Pump,Potable,None,Functional,22-Feb-2026,2059,5,31.4477,74.31172
+PK-0024,Lyari,Karachi South,Sindh,Motorized Borehole,pending,,OK,2025-11-20,"4,539",13,24.87007,66.9615
+PK-0152,Ratodero,Larkana,Sindh,hand pump,Pass,None,Functional,2025-10-12,1584,6,27.8082,68.26775
+PK-0022,Lyari,Karachi South,Sindh,HP,unsafe,E. coli,broken,2025-10-18,2471,57,24.88405,66.98645
+PK-0130,Diplo,Tharparkar,Sindh,Borehole,UNSAFE,Salinity (TDS),Broken,2026-04-23,1051,48,24.49713,69.5666
+PK-0011,Orangi Town,Karachi West,Sindh,RO Plant,Not Safe,E. coli,Working,24/03/2026,,72,24.95496,66.99079
+PK-0339,Dera Bugti,Dera Bugti,Balochistan,Tube Well, Safe ,None,Operational,11-Dec-2025,575,1,29.00723,69.17984
+PK-0113,Chachro,Tharparkar,Sindh,Tanker Point,Potable,None,Operational,27/10/2024,1254,5,25.0941,70.21956
+PK-0315,Sariab,Quetta,Balochistan,Filtration Plant,Not Safe,Arsenic,Working,2025-11-11,3969,43,30.17009,66.97735
+PK-0333,Dera Bugti,Dera Bugti,Balochistan,bore hole, Safe ,None,Partially Working,23/09/2024,1004,,29.03725,69.14601
+PK-0214,Shahdara,Lahore,Punjab,filtration plant,un-safe,Arsenic,Intermittent,2026-04-06,8059,100,31.63,74.31679
+PK-0117,  CHACHRO ,Tharparkar,Sindh,Handpump,Contaminated,Salinity (TDS),working,04/08/2025,146,14,25.11052,70.22717
+PK-0282,Pabbi,Nowshera,Khyber Pakhtunkhwa,HP,Needs Inspection,,working,2026-03-28,,14,34.03985,71.80135
+PK-0229,Alipur,Muzaffargarh,Punjab,Piped Water,Not Safe,Turbidity,Partial,2025-11-20,3131,61,29.36573,70.91175
+PK-0145,Ratodero,Larkana,Sindh,Piped Supply,Pass,None,Operational,26-Jan-2026,"5,830",14,27.80759,68.28312
+PK-9127,   ,Tharparkar,Sindh,Handpump,Potable,None,Not Working,,571,7,24.47828,69.55579
+PK-0158,Dokri,Larkana,Sindh,Hand Pump,Unsafe,Arsenic,Operational,16-Aug-2025,1741,26,27.37079,68.06264
+PK-0293,Pabbi,Nowshera,Khyber Pakhtunkhwa,bore hole,Unsafe,Turbidity,Not Working,,840,39,33.99108,71.80355
+PK-0025,Lyari,Karachi South,Sindh,Filtration Plant, Safe ,None,OK,2025-07-07,7107,9,24.89442,66.99382
+PK-0188,Kot Lakhpat,Lahore,Punjab,Tube Well,Safe,None,Low Flow,10/07/2026,2888,8,31.45629,74.31422
+PK-0013,Lyari,Karachi South,Sindh,Hand Pump,Unfit,E. coli,working,2026-05-21,1597,28,24.86994,66.97603
+PK-0009,Orangi Town,Karachi West,Sindh,Piped Supply,To Be Tested,,broken,2025-07-06,12392,,24.9582,66.96047
+PK-0187,Kot Lakhpat,Lahore,Punjab,Handpump,SAFE,None,Intermittent,03/08/2025,1568,,31.43565,74.29578
+PK-0133,  DIPLO ,Tharparkar,Sindh,HP,Unsafe,Fluoride,broken,,370,31,24.47933,69.57821
+PK-0210,Shahdara,Lahore,Punjab,Tubewell,safe,None,working,11-May-2025,,1,31.61703,74.30797
+PK-0205,Shahdara,Lahore,Punjab,Open Well,Unsafe,Fluoride,Working,25/03/2026,1297,31,31.57098,74.29312
+PK-0269,Mattani,Peshawar,Khyber Pakhtunkhwa,Water Tanker Point,OK,None,Functional,2026-05-05,,2,33.86637,71.52916
+PK-0055,  KORANGI ,Karachi East,Sindh,Handpump,Pass,None,Needs Repair,2025-06-06,2673,12,24.78904,67.10407
+PK-0028,Lyari,Karachi South,Sindh,HP,Pending Test,,OK,2026-05-27,2304,12,24.88936,66.96124
+PK-0089,Mithi,Tharparkar,Sindh,Filtration Plant,UNSAFE,Salinity (TDS),broken,04/11/2025,3569,73,24.75868,69.81349
+PK-0141,Ratodero,Larkana,Sindh,Tanker Point,UNSAFE,E. coli,OK,2025-04-16,3484,31,27.7655,68.27572
+PK-0218,Kasur City,Kasur,Punjab,Open Well,Inspection Due,,Non-Functional,2026-05-07,1111,19,31.11924,74.47072
+PK-0048,Korangi,Karachi East,Sindh,HP,Needs Inspection,,working,2025-11-20,60,6,24.82961,67.13064
+PK-0040,Baldia Town,Karachi West,Sindh,bore hole,Unfit,E. coli,Partially Working,06-Apr-2025,3844,55,24.91169,66.97408
+PK-0304,Hazara Town,Quetta,Balochistan,Piped Supply,safe,None,Out of Order,2026-06-26,4202,8,30.14968,66.97454
+PK-0203,Shahdara,Lahore,Punjab,bore hole,?,,Partially Working,2025-05-06,4086,,31.60675,74.27623
+PK-0026,Lyari,Karachi South,Sindh,Hand Pump,safe,None,Intermittent,2026-01-13,3202,11,24.90943,67.00154
+PK-0192,Kot Lakhpat,Lahore,Punjab,Borehole,Pending Test,,working,2026-01-11,4680,-1,31.42863,74.32864
+PK-0326,Dera Bugti,Dera Bugti,Balochistan,piped supply,Contaminated,Salinity (TDS),Working,22/07/2026,2212,32,29.04824,69.15858
+PK-0126,Diplo,Tharparkar,Sindh,hand pump,Not Safe,Fluoride,broken,2025-08-14,476,38,24.44987,69.57208
+PK-0259,  BADHBER ,Peshawar,Khyber Pakhtunkhwa,Piped Water,unsafe,Turbidity,Non-Functional,17/07/2025,4801,104,33.9182,71.51449
+PK-0080,Malir,Karachi East,Sindh,Motorized Borehole,UNSAFE,E. coli,Operational,,3246,42,24.88201,67.23636
+PK-0060,Korangi,Karachi East,Sindh,RO Plant,SAFE,None,Partial,22-Nov-2025,7923,-1,24.84555,67.15499
+PK-0034,Baldia Town,Karachi West,Sindh,hand pump,Unfit,Arsenic,Intermittent,08/02/2026,2062,33,24.89323,66.96022
+PK-0114,Chachro,Tharparkar,Sindh,Tube Well,Potable,None,Working,06/10/2025,789,2,25.12445,70.23971
+PK-0317,Sariab,Quetta,Balochistan,Piped Water,Pending Test,,OK,,5360,19,30.1555,67.00276
+PK-0266,Badhber,Peshawar,Khyber Pakhtunkhwa,RO Plant,SAFE,None,Working,13/02/2026,,11,33.92714,71.52796
+PK-0078,Malir,Karachi East,Sindh,dug well,To Be Tested,,Functional,08-Apr-2025,1514,8,24.90395,67.21662
+PK-0240,Rajanpur City,Rajanpur,Punjab,Open Well,UNSAFE,Turbidity,Non-Functional,2025-10-13,930,42,29.09423,70.3315
+PK-0224,Kasur City,Kasur,Punjab,Piped Supply,N/A,None,Intermittent,05/11/2025,7817,12,31.09171,74.47815
+PK-0120,Chachro,Tharparkar,Sindh,filtration plant, Safe ,None,Partially Working,09-Nov-2023,1820,3,25.10918,70.27043
+PK-0253,Rajanpur City,Rajanpur,Punjab,Hand Pump,Contaminated,Turbidity,Not Working,2025-07-15,427,50,29.08308,70.3489
+PK-0019,Lyari,Karachi South,Sindh,Hand Pump,UNSAFE,E. coli,Non-Functional,05/02/2026,2925,73,24.86818,66.97574
+PK-0041,Baldia Town,Karachi West,Sindh,Piped Water,Safe,None,Not Working,2024-08-27,9449,26,24.92805,66.95222
+PK-0164,Dokri,Larkana,Sindh,RO Plant,Pass,None,working,15-Oct-2025,"3,022",6,27.36485,68.09254
+PK-0062,Gadap Town,Karachi Central,Sindh,piped supply,Pass,None,Non-Functional,2025-11-20,6022,15,25.08029,67.15066
+PK-0225,Kasur City,Kasur,Punjab,Motorized Borehole,UNSAFE,Arsenic,working,2025-09-07,2407,33,31.12063,74.4411
+PK-0071,Gadap Town,Karachi Central,Sindh,piped supply,To Be Tested,,Non-Functional,18-Aug-2025,"5,865",,25.08413,67.14174
+PK-0180,Tando Muhammad Khan,Tando M. Khan,Sindh,HP,Not Safe,Arsenic,Operational,2026-01-11,610,14,25.12574,68.52029
+PK-0254,  RAJANPUR CITY ,Rajanpur,Punjab,Motorized Borehole,un-safe,Turbidity,Intermittent,2025-12-14,"1,613",35,29.11144,70.3191
+PK-0303,Hazara Town,Quetta,Balochistan,Piped Water,OK,None,Operational,26-Apr-2025,4859,9,30.14199,66.94473
+PK-0052,  KORANGI ,Karachi East,Sindh,Tanker Point,Pass,None,Intermittent,30-Apr-2026,4989,13,24.78866,67.10877
+PK-0014,  LYARI ,Karachi South,Sindh,hand pump,Pass,None,Not Working,15/01/2026,3363,10,24.86226,66.99154
+PK-0065,Gadap Town,Karachi Central,Sindh,Hand Pump,Unfit,Salinity (TDS),Broken,20/03/2026,1743,45,25.09225,67.12435
+PK-0308,Hazara Town,Quetta,Balochistan,Tanker Stand,Not Safe,Turbidity,OK,2025-07-21,2285,28,30.17068,66.94533
+PK-0227,Alipur,Muzaffargarh,Punjab,Water Tanker Point,Potable,None,Broken,04-Feb-2025,2162,6,29.39231,70.90052
+PK-0066,Gadap Town,Karachi Central,Sindh,Water Tanker Point,Not Safe,Salinity (TDS),OK,2025-10-21,2790,,25.06375,67.15254
+PK-0087,Mithi,Tharparkar,Sindh,bore hole,To Be Tested,,Out of Order,2026-04-19,1547,21,24.74795,69.78182
+PK-0091,Mithi,Tharparkar,Sindh,hand pump,SAFE,None,Not Working,09/03/2025,1329,8,24.73553,69.81591
+PK-0008,Orangi Town,Karachi West,Sindh,HP,Needs Inspection,,Partial,22-Sep-2025,1708,11,24.93754,66.99051
+PK-0236,Alipur,Muzaffargarh,Punjab,bore hole,Contaminated,Turbidity,Broken,31/07/2025,912,30,29.37236,70.92492
+PK-0118,Chachro,Tharparkar,Sindh,Dug Well,un-safe,Salinity (TDS),Non-Functional,30/12/2025,690,33,25.12149,70.2203
+PK-0235,Alipur,Muzaffargarh,Punjab,dug well,Contaminated,Turbidity,Operational,12-Jun-2026,976,18,29.34941,70.90171
+PK-0335,Dera Bugti,Dera Bugti,Balochistan,RO Plant,Inspection Due,,Not Working,12/05/2026,1384,18,29.01549,69.13813
+PK-0042,Baldia Town,Karachi West,Sindh,Hand Pump,Unsafe,E. coli,Out of Order,2025-07-18,2209,60,24.88929,66.95309
+PK-0030,Baldia Town,Karachi West,Sindh,Open Well,Not Safe,Turbidity,Not Working,14/10/2025,,-1,24.90445,66.94815
+PK-0220,Kasur City,Kasur,Punjab,bore hole,SAFE,None,Operational,06/11/2025,2386,7,31.10511,74.43991
+PK-0230,Alipur,Muzaffargarh,Punjab,Motorized Borehole,Unfit,Turbidity,OK,2025-12-06,1013,19,29.37652,70.86966
